@@ -15,7 +15,6 @@ const footer = $("footer");
 footer.append(el("span", { textContent: `© ${new Date().getFullYear()} ${SITE.name}. כל הזכויות על התמונות, הסרטונים והעיצובים שמורות.` }));
 if (SITE.phone) footer.append(el("a", { href: "tel:" + SITE.phone, textContent: SITE.phone, dir: "ltr" }));
 if (SITE.email) footer.append(el("a", { href: "mailto:" + SITE.email, textContent: SITE.email, dir: "ltr" }));
-if (SITE.draft) footer.append(el("span", { textContent: "טיוטה. הסרטונים והעיצובים זמניים." }));
 
 /* viewer shared by both pages */
 const viewer = $(".viewer");
@@ -74,11 +73,12 @@ function reel(items, big, small) {
 }
 
 if (page === "video") {
-  const thumb = v => v.thumb || `https://i.ytimg.com/vi/${v.youtube}/maxresdefault.jpg`;
+  const thumb = v => v.thumb || (v.youtube ? `https://i.ytimg.com/vi/${v.youtube}/maxresdefault.jpg` : "");
+  const soon = () => el("p", { className: "empty", textContent: "הסרטון יעלה בקרוב" });
   const player = v => el("div", { className: "screen" }, ...(v.youtube
     ? [el("iframe", { src: `https://www.youtube-nocookie.com/embed/${v.youtube}?autoplay=1&rel=0`, title: v.title, allow: "autoplay; encrypted-media; picture-in-picture; fullscreen", allowFullscreen: true, referrerPolicy: "strict-origin-when-cross-origin" })]
-    : [el("img", { src: thumb(v), alt: "" }), el("p", { textContent: "כאן יתנגן הסרטון" })]));
-  reel(SITE.videos, player, (v, i) => el("img", { src: thumb(v), alt: "", loading: i ? "lazy" : "eager" }));
+    : [soon()]));
+  reel(SITE.videos, player, (v, i) => thumb(v) ? el("img", { src: thumb(v), alt: "", loading: i ? "lazy" : "eager" }) : soon());
 }
 
 if (page === "design") {

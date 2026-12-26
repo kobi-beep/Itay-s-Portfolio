@@ -1,10 +1,8 @@
 // ===== הקובץ היחיד שצריך לערוך =====
 // תמונות: לשים בתיקייה images ולכתוב למשל "images/01.jpg"
 // סרטונים: youtube = הקוד שמופיע בלינק אחרי v=  (אפשר סרטון "לא רשום")
-const P = (id, w = 1600, h = 1067) => `https://picsum.photos/id/${id}/${w}/${h}`; // תמונות זמניות
 
 const SITE = {
-  draft: true, // להפוך ל-false לפני ההגשה: מוריד את הסימון "טיוטה"
   name: "איתי ששון",
   role: "עריכת וידאו, צילום סטילס ועיצוב גרפי",
   hero: "images/silhouette.jpg",
@@ -67,9 +65,6 @@ const SITE = {
   // thumb = תמונה מרובעת לרשימה (לא חובה)
   // more = תמונות נוספות של אותו פרויקט, מופיעות כשפותחים אותו
   designs: [
-    { title: "חפיסה צהובה", did: "קונספט ועיצוב", tool: "נוצר בעזרת AI",
-      text: "חפיסת קלפים לאוהדי מכבי תל אביב. כל שחקן מקבל קלף: דור פרץ הוא המלך, אבי נמני הוא הג׳וקר. המסגרת, הזהב והכחול־צהוב מחברים את הקלפים והקופסה לסט אחד. פרויקט אישי, לא מוצר רשמי.",
-      src: "images/cards-set.jpg", more: ["images/cards-king.jpg", "images/cards-joker.jpg"] },
     { title: "Burgeria on Fire", did: "קונספט ועיצוב", tool: "בסיס ב־AI, טקסטים בעריכה ידנית",
       text: "שער לתפריט של מסעדת המבורגרים דמיונית. נעשה כמשימה במגמת תקשוב. למעלה שם המסעדה, במרכז ההמבורגר, ולמטה פרטי הקשר והרשתות החברתיות.",
       src: "images/menu.jpg", thumb: "images/menu-thumb.jpg" },
@@ -78,15 +73,24 @@ const SITE = {
       src: "images/bizcard-front.jpg", more: ["images/bizcard-back.jpg"], thumb: "images/bizcard-thumb.jpg" },
     { title: "נר לזכרם", did: "קונספט ועיצוב", tool: "Illustrator",
       text: "כרזה לזכר הנרצחים והנופלים. נעשתה כמשימה במגמת תקשוב. חיילים מול הגדר, דגל ישראל ברקע ונר זיכרון בחזית.",
-      src: "images/memorial.jpg", thumb: "images/memorial-thumb.jpg" }
+      src: "images/memorial.jpg", thumb: "images/memorial-thumb.jpg" },
+    { title: "Cobra Kai", did: "קונספט ועיצוב", tool: "Illustrator",
+      text: "כרזת מעריצים לסדרה Cobra Kai. נעשתה כמשימה במגמת תקשוב. קולאז׳ של הדמויות על רקע זהוב, סמל הקוברה בשקיפות מעליהן ושם הסדרה למעלה.",
+      src: "images/cobra-kai.jpg", thumb: "images/cobra-kai-thumb.jpg" },
+    { title: "חפיסה צהובה", did: "קונספט ועיצוב", tool: "נוצר בעזרת AI",
+      text: "חפיסת קלפים לאוהדי מכבי תל אביב. כל שחקן מקבל קלף: דור פרץ הוא המלך, אבי נמני הוא הג׳וקר. המסגרת, הזהב והכחול־צהוב מחברים את הקלפים והקופסה לסט אחד. פרויקט אישי, לא מוצר רשמי.",
+      src: "images/cards-set.jpg", more: ["images/cards-king.jpg", "images/cards-joker.jpg"] },
+    { title: "צהוב בשחור־לבן", did: "עיבוד תמונה ועיצוב", tool: "Illustrator",
+      text: "שחקן מכבי תל אביב על המגרש. נעשה כמשימה במגמת תקשוב. הרקע בשחור־לבן, השחקן נשאר בצבע, ומסביב מסגרת כמו של תמונה על הקיר.",
+      src: "images/maccabi-player.jpg", thumb: "images/maccabi-player-thumb.jpg" }
   ],
 
   // thumb לא חובה: בלעדיו נלקחת התמונה מיוטיוב
   // text לא חובה: משפט או שניים על הסרטון
   videos: [
-    { title: "סרטון לזכרו של אורי ז״ל", did: "ראיונות, צילום ועריכה", tool: "", text: "ראיינתי בבית המשפחה את אחיו התאום ואת אחיו הקטן. הסרטון שותף בכיתה של המחנכת שלימדה אותו בילדותו.", youtube: "", thumb: P(1019, 1600, 900) },
-    { title: "שם הסרטון", did: "מה איתי עשה", tool: "תוכנה", youtube: "", thumb: P(1050, 1600, 900) },
-    { title: "שם הסרטון", did: "מה איתי עשה", tool: "תוכנה", youtube: "", thumb: P(1069, 1600, 900) },
-    { title: "שם הסרטון", did: "מה איתי עשה", tool: "תוכנה", youtube: "", thumb: P(452, 1600, 900) }
+    { title: "סרטון לזכרו של אורי ז״ל", did: "ראיונות, צילום ועריכה", tool: "", text: "ראיינתי בבית המשפחה את אחיו התאום ואת אחיו הקטן. הסרטון שותף בכיתה של המחנכת שלימדה אותו בילדותו.", youtube: "" },
+    { title: "סרטון נוסף", did: "בקרוב", tool: "", youtube: "" },
+    { title: "סרטון נוסף", did: "בקרוב", tool: "", youtube: "" },
+    { title: "סרטון נוסף", did: "בקרוב", tool: "", youtube: "" }
   ]
 };
