@@ -76,7 +76,9 @@ const SITE = {
     { title: "כרטיס ביקור", did: "קונספט, צילום ועיצוב", tool: "בסיס ב־AI, טקסטים בעריכה ידנית",
       text: "כרטיס ביקור אישי, דו־צדדי. בחזית: צללית שצילמתי, שם, תחומי עיסוק ופרטי קשר. בגב: שלושת התחומים שלי, וידאו, סטילס ועיצוב גרפי. בשחור־לבן, כמו האתר.",
       src: "images/bizcard-front.jpg", more: ["images/bizcard-back.jpg"], thumb: "images/bizcard-thumb.jpg" },
-    { title: "עיבוד תמונה", did: "עבור מי, ומה איתי עשה", tool: "Photoshop", text: "משפט אחד: מה היה לפני, ומה השתנה.", src: "" }
+    { title: "נר לזכרם", did: "קונספט ועיצוב", tool: "Illustrator",
+      text: "כרזה לזכר הנרצחים והנופלים. נעשתה כמשימה במגמת תקשוב. חיילים מול הגדר, דגל ישראל ברקע ונר זיכרון בחזית.",
+      src: "images/memorial.jpg", thumb: "images/memorial-thumb.jpg" }
   ],
 
   // thumb לא חובה: בלעדיו נלקחת התמונה מיוטיוב
