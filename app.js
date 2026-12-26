@@ -21,10 +21,12 @@ const viewer = $(".viewer");
 let list = [], at = 0, draw;
 function openViewer(items, i, drawFn) { list = items; at = i; draw = drawFn; show(); viewer.showModal(); document.documentElement.style.overflow = "hidden"; }
 function step(d) { at = (at + d + list.length) % list.length; show(); }
+function hush() { $("video", viewer)?.pause(); }
 function show() {
+  hush();
   const media = el("div", { className: "media" }, draw(list[at]));
   viewer.querySelector(".media") ? viewer.querySelector(".media").replaceWith(media) : viewer.append(
-    el("div", { className: "bar" }, el("span"), el("button", { textContent: "סגירה", onclick: () => viewer.close() })),
+    el("div", { className: "bar" }, el("span"), el("button", { textContent: "סגירה", onclick: () => { hush(); viewer.close(); } })),
     media,
     el("div", { className: "bar" }, el("span", { className: "info" }),
       el("div", {}, el("button", { textContent: "הקודם", onclick: () => step(-1) }), el("button", { textContent: "הבא", onclick: () => step(1) }))));
@@ -32,10 +34,11 @@ function show() {
   $(".info", viewer).replaceChildren(el("b", { textContent: list[at].title || "" }), el("i", { textContent: `© ${SITE.name}` }));
 }
 if (viewer) {
+  viewer.addEventListener("cancel", hush);
   viewer.addEventListener("close", () => { $(".media", viewer)?.replaceChildren(); document.documentElement.style.overflow = ""; });
-  viewer.addEventListener("keydown", e => { if (e.key === "ArrowLeft") step(1); if (e.key === "ArrowRight") step(-1); });
+  viewer.addEventListener("keydown", e => { if (e.target.tagName === "VIDEO") return; if (e.key === "ArrowLeft") step(1); if (e.key === "ArrowRight") step(-1); });
   let x = null, y = 0;
-  viewer.addEventListener("touchstart", e => { x = e.touches.length === 1 ? e.touches[0].clientX : null; y = e.touches[0].clientY; }, { passive: true });
+  viewer.addEventListener("touchstart", e => { x = e.touches.length === 1 && e.target.tagName !== "VIDEO" ? e.touches[0].clientX : null; y = e.touches[0].clientY; }, { passive: true });
   viewer.addEventListener("touchend", e => { if (x === null) return; const d = e.changedTouches[0].clientX - x; if (Math.abs(d) > 50 && Math.abs(d) > Math.abs(e.changedTouches[0].clientY - y)) step(d > 0 ? 1 : -1); x = null; });
 }
 
@@ -75,7 +78,7 @@ function reel(items, big, small) {
 if (page === "video") {
   const thumb = v => v.thumb || (v.youtube ? `https://i.ytimg.com/vi/${v.youtube}/maxresdefault.jpg` : "");
   const soon = () => el("p", { className: "empty", textContent: "הסרטון יעלה בקרוב" });
-  const player = v => el("div", { className: "screen" }, ...(v.youtube
+  const player = v => v.file ? el("video", { src: v.file, controls: true, autoplay: true, playsInline: true, title: v.title }) : el("div", { className: "screen" }, ...(v.youtube
     ? [el("iframe", { src: `https://www.youtube-nocookie.com/embed/${v.youtube}?autoplay=1&rel=0`, title: v.title, allow: "autoplay; encrypted-media; picture-in-picture; fullscreen", allowFullscreen: true, referrerPolicy: "strict-origin-when-cross-origin" })]
     : [soon()]));
   reel(SITE.videos, player, (v, i) => thumb(v) ? el("img", { src: thumb(v), alt: "", loading: i ? "lazy" : "eager" }) : soon());

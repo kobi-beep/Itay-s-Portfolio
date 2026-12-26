@@ -85,12 +85,12 @@ const SITE = {
       src: "images/maccabi-player.jpg", thumb: "images/maccabi-player-thumb.jpg" }
   ],
 
-  // thumb לא חובה: בלעדיו נלקחת התמונה מיוטיוב
+  // סרטון מהתיקייה videos: file = "videos/01.mp4" וגם thumb. סרטון מיוטיוב: youtube = הקוד, ו־thumb לא חובה
   // text לא חובה: משפט או שניים על הסרטון
   videos: [
-    { title: "סרטון לזכרו של אורי ז״ל", did: "ראיונות, צילום ועריכה", tool: "", text: "ראיינתי בבית המשפחה את אחיו התאום ואת אחיו הקטן. הסרטון שותף בכיתה של המחנכת שלימדה אותו בילדותו.", youtube: "" },
-    { title: "סרטון נוסף", did: "בקרוב", tool: "", youtube: "" },
-    { title: "סרטון נוסף", did: "בקרוב", tool: "", youtube: "" },
-    { title: "סרטון נוסף", did: "בקרוב", tool: "", youtube: "" }
+    { title: "שוטפים את האוטו", did: "צילום בטלפון ועריכה", tool: "CapCut", text: "סרטון הומור קצר על שטיפת רכב.", file: "videos/car-wash.mp4", thumb: "images/video-car-wash.jpg" },
+    { title: "ברצלונה, היום הראשון", did: "צילום בטלפון ועריכה", tool: "CapCut", text: "יומן טיול משפחתי, מהרכבת לשדה התעופה ועד סוף היום הראשון בעיר.", file: "videos/barcelona-1.mp4", thumb: "images/video-barcelona-1.jpg" },
+    { title: "ברצלונה, היום השני", did: "צילום בטלפון ועריכה", tool: "CapCut", text: "ההמשך של יומן הטיול: מוזיאון, הקתדרלה ורחובות העיר.", file: "videos/barcelona-2.mp4", thumb: "images/video-barcelona-2.jpg" },
+    { title: "סרטון לזכרו של אורי ז״ל", did: "ראיונות, צילום ועריכה", tool: "", text: "ראיינתי בבית המשפחה את אחיו התאום ואת אחיו הקטן. הסרטון שותף בכיתה של המחנכת שלימדה אותו בילדותו.", youtube: "" }
   ]
 };
