@@ -89,6 +89,7 @@ const SITE = {
   // text לא חובה: משפט או שניים על הסרטון
   videos: [
     { title: "שוטפים את האוטו", did: "צילום בטלפון ועריכה", tool: "CapCut", text: "סרטון הומור קצר על שטיפת רכב.", file: "videos/car-wash.mp4", thumb: "images/video-car-wash.jpg" },
+    { title: "גיבורי־על", did: "עריכה", tool: "", text: "אדיט קצבי למוזיקה, מקטעים של סרטי מארוול: ספיידרמן, הענק הירוק, איירון מן ות׳ור.", file: "videos/superheroes.mp4", thumb: "images/video-superheroes.jpg" },
     { title: "ברצלונה, היום הראשון", did: "צילום בטלפון ועריכה", tool: "CapCut", text: "יומן טיול משפחתי, מהרכבת לשדה התעופה ועד סוף היום הראשון בעיר.", file: "videos/barcelona-1.mp4", thumb: "images/video-barcelona-1.jpg" },
     { title: "ברצלונה, היום השני", did: "צילום בטלפון ועריכה", tool: "CapCut", text: "ההמשך של יומן הטיול: מוזיאון, הקתדרלה ורחובות העיר.", file: "videos/barcelona-2.mp4", thumb: "images/video-barcelona-2.jpg" },
     { title: "סרטון לזכרו של אורי ז״ל", did: "ראיונות, צילום ועריכה", tool: "", text: "ראיינתי בבית המשפחה את אחיו התאום ואת אחיו הקטן. הסרטון שותף בכיתה של המחנכת שלימדה אותו בילדותו.", youtube: "" }
