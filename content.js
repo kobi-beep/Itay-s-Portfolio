@@ -89,8 +89,9 @@ const SITE = {
   // text לא חובה: משפט או שניים על הסרטון
   videos: [
     { title: "שוטפים את האוטו", did: "צילום בטלפון ועריכה", tool: "CapCut", text: "סרטון הומור קצר על שטיפת רכב.", file: "videos/car-wash.mp4", thumb: "images/video-car-wash.jpg" },
-    { title: "גיבורי־על", did: "עריכה", tool: "", text: "אדיט קצבי למוזיקה, מקטעים של סרטי מארוול: ספיידרמן, הענק הירוק, איירון מן ות׳ור.", file: "videos/superheroes.mp4", thumb: "images/video-superheroes.jpg" },
+    { title: "גיבורי־על", did: "עריכה", tool: "CapCut", text: "אדיט קצבי למוזיקה, מקטעים של סרטי מארוול: ספיידרמן, הענק הירוק, איירון מן ות׳ור.", file: "videos/superheroes.mp4", thumb: "images/video-superheroes.jpg" },
     { title: "THE BOSS", did: "פיתוח המערכת ועריכת הסרטון", tool: "", text: "סרטון הדגמה למערכת לניהול כסף, שפיתחתי ובניתי לבד: הכנסות והוצאות, נעילת כסף למטרה, מחשבון שכר, ממיר מטבעות ומחשבון.", file: "videos/the-boss.mp4", thumb: "images/video-the-boss.jpg" },
+    { title: "איטליה", did: "עריכה", tool: "CapCut", text: "אדיט שמתחיל בגבר ששר ורוקד בפארק, ועובר לנבחרת איטליה בכדורגל, לקולוסיאום ולמגדל פיזה.", file: "videos/italy.mp4", thumb: "images/video-italy.jpg" },
     { title: "פרדס חנה", did: "", tool: "", text: "סרטון היכרות עם פרדס חנה.", youtube: "" }
   ]
 };
