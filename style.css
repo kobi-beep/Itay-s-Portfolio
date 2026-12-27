@@ -97,9 +97,14 @@ header nav [aria-current] { border-color: currentColor; }
 footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 28px; padding: clamp(56px, 8vw, 110px) var(--pad) 32px; color: var(--soft); }
 .home footer { padding-top: 0; }
 footer a:hover { color: var(--ink); }
+.contact { display: flex; align-items: center; margin-right: auto; white-space: nowrap; line-height: 1.2; }
+.contact a { display: flex; align-items: center; gap: .45em; }
+.contact a + a { margin-left: .75em; padding-left: .75em; border-left: 1px solid; }
+.contact svg { width: 1em; height: 1em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 
 @media (max-width: 1000px) { .reel { grid-template-columns: 1fr; } }
 @media (max-width: 700px) {
+  .contact { font-size: min(14px, 3.7vw); margin-top: 8px; }
   header nav, .intro nav { gap: 18px; }
   .about { grid-template-columns: 1fr; }
   .reel button { grid-template-columns: 140px minmax(0, 1fr); }
