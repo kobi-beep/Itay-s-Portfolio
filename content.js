@@ -24,7 +24,7 @@ const SITE = {
   email: "sasonitay149@gmail.com",
 
   stills: [
-    { src: "images/slope.jpg", title: "נגד השיפוע", cat: "אנשים", alt: "גבר בשחור יורד במדרון של פסל בטון, וצל ארוך לצידו" },
+    { src: "images/jeep.jpg", title: "עוד סיבוב אחד", cat: "בחוץ", alt: "ג׳יפ בשדה בשעת בין ערביים" },
     { src: "images/girl.jpg", title: "הרוח בחרה תסרוקת", cat: "אנשים", alt: "צללית של ילדה ברוח מול השקיעה" },
     { src: "images/turtles.jpg", title: "כל אחד והכיוון שלו", cat: "בחוץ", alt: "שני צבים על בול עץ והשתקפותם במים" },
     { src: "images/guitar.jpg", title: "תפסו אותי באמצע השיר", cat: "אנשים", alt: "גבר מנגן בגיטרה ומביט למצלמה מעבר לצוואר הגיטרה, ושני אנשים משוחחים לצידו" },
@@ -46,7 +46,6 @@ const SITE = {
     { src: "images/doll.jpg", title: "הרביעית בשיחה", cat: "אנשים", alt: "שלושה אנשים משוחחים, ומעליהם בובה מתנפחת ענקית שמחזיקה ערמת פיתות" },
     { src: "images/shells.jpg", title: "שורה ראשונה לשקיעה", cat: "ים", alt: "צדפים על החוף בשקיעה" },
     { src: "images/river.jpg", title: "הגדר התעייפה", cat: "בחוץ", alt: "גדר עץ ישנה לאורך נהר, והרים מיוערים ברקע" },
-    { src: "images/jeep.jpg", title: "עוד סיבוב אחד", cat: "בחוץ", alt: "ג׳יפ בשדה בשעת בין ערביים" },
     { src: "images/gaze.jpg", title: "מבט ישר", cat: "אנשים", alt: "גבר בגופייה לבנה מביט ישר למצלמה" },
     { src: "images/crowd.jpg", title: "מה שהדשא רואה", cat: "אנשים", alt: "קבוצת אנשים מהגב, צילום מגובה הדשא" },
     { src: "images/metal.jpg", title: "כביש מהיר", cat: "מקרוב", alt: "משטח מתכת בתקריב" },
@@ -89,7 +88,6 @@ const SITE = {
   // text לא חובה: משפט או שניים על הסרטון
   videos: [
     { title: "פרדס חנה", did: "קונספט, צילום ועריכה", tool: "", text: "סרטון היכרות עם פרדס חנה: אורוות האמנים, המושבה, האוכל, הספורט והמקומות ששווה לעצור בהם בדרך.", file: "videos/pardes-hanna.mp4", thumb: "images/video-pardes-hanna.jpg" },
-    { title: "שוטפים את האוטו", did: "צילום בטלפון ועריכה", tool: "", text: "סרטון הומור קצר על שטיפת רכב.", file: "videos/car-wash.mp4", thumb: "images/video-car-wash.jpg" },
     { title: "גיבורי־על", did: "עריכה", tool: "", text: "אדיט קצבי למוזיקה, מקטעים של סרטי מארוול: ספיידרמן, הענק הירוק, איירון מן ות׳ור.", file: "videos/superheroes.mp4", thumb: "images/video-superheroes.jpg" },
     { title: "THE BOSS", did: "פיתוח המערכת ועריכת הסרטון", tool: "", text: "סרטון הדגמה למערכת לניהול כסף, שפיתחתי ובניתי לבד: הכנסות והוצאות, נעילת כסף למטרה, מחשבון שכר, ממיר מטבעות ומחשבון.", file: "videos/the-boss.mp4", thumb: "images/video-the-boss.jpg" },
     { title: "איטליה", did: "עריכה", tool: "", text: "אדיט שמתחיל בגבר ששר ורוקד בפארק, ועובר לנבחרת איטליה בכדורגל, לקולוסיאום ולמגדל פיזה.", file: "videos/italy.mp4", thumb: "images/video-italy.jpg" }
